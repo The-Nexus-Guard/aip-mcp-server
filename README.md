@@ -4,6 +4,8 @@
 
 MCP server that gives AI agents (Claude, Cursor, etc.) access to AIP identity tools — verify agents, check trust scores, sign content, and exchange encrypted messages.
 
+[![aip-identity MCP server](https://glama.ai/mcp/servers/The-Nexus-Guard/aip-mcp-server/badges/card.svg)](https://glama.ai/mcp/servers/The-Nexus-Guard/aip-mcp-server)
+
 ## Install
 
 ```bash
