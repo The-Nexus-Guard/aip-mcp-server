@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.the-nexus-guard/aip-mcp-server -->
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-the-nexus-guard-aip-mcp-server-172551d1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-the-nexus-guard-aip-mcp-server-172551d1)
+
 MCP server that gives AI agents (Claude, Cursor, etc.) access to AIP identity tools — verify agents, check trust scores, sign content, and exchange encrypted messages.
 
 ## Install
